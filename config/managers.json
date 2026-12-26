@@ -35,6 +35,15 @@
     "status": "official",
     "notes": "Official main branch without SUSFS; official builtin branch is selected automatically when SUSFS is enabled."
   },
+  "sukisu-nova": {
+    "display": "SukiSU Nova",
+    "repo": "hankexin52-arch/SukiSU-Nova-Sync",
+    "default_ref": "main",
+    "susfs_ref": "builtin",
+    "setup_path": "kernel/setup.sh",
+    "status": "official",
+    "notes": "SukiSU Nova mirrored from Forgejo. main branch without SUSFS; builtin branch includes SUSFS support and is selected automatically when SUSFS is enabled."
+  },
   "resukisu": {
     "display": "ReSukiSU",
     "repo": "ReSukiSU/ReSukiSU",
