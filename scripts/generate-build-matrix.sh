@@ -45,6 +45,7 @@ manager_flags = [
     ("kernelsu", os.environ.get("BUILD_KERNELSU", "false")),
     ("kernelsu-next", os.environ.get("BUILD_KERNELSU_NEXT", "false")),
     ("sukisu-ultra", os.environ.get("BUILD_SUKISU_ULTRA", "false")),
+    ("sukisu-nova", os.environ.get("BUILD_SUKISU_NOVA", "false")),
     ("resukisu", os.environ.get("BUILD_RESUKISU", "false")),
 ]
 
