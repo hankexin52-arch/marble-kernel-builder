@@ -168,6 +168,7 @@ jobs:
           KERNEL_SOURCE: ${{ inputs.kernel_source }}
           BUILD_KERNELSU_NEXT: ${{ inputs.build_kernelsu_next }}
           BUILD_SUKISU_ULTRA: ${{ inputs.build_sukisu_ultra }}
+          BUILD_SUKISU_NOVA: ${{ inputs.build_sukisu_nova }}
           BUILD_RESUKISU: ${{ inputs.build_resukisu }}
           ENABLE_SUSFS: ${{ inputs.enable_susfs }}
         run: |
