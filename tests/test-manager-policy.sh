@@ -52,6 +52,7 @@ expected = {
     "kernelsu": "tiann/KernelSU",
     "kernelsu-next": "KernelSU-Next/KernelSU-Next",
     "sukisu-ultra": "SukiSU-Ultra/SukiSU-Ultra",
+    "sukisu-nova": "hankexin52-arch/SukiSU-Nova-Sync",
     "resukisu": "ReSukiSU/ReSukiSU",
 }
 actual = {name: entry["repo"] for name, entry in managers.items()}
