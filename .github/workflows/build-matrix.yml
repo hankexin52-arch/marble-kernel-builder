@@ -55,6 +55,10 @@ on:
         description: "Manager: SukiSU Ultra"
         type: boolean
         default: false
+      build_sukisu_nova:
+        description: "Manager: SukiSU Nova"
+        type: boolean
+        default: false
       build_resukisu:
         description: "Manager: ReSukiSU"
         type: boolean
