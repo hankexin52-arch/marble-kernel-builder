@@ -14,7 +14,7 @@ SUSFS_EXPECTED_VERSION="${SUSFS_EXPECTED_VERSION:-}"
 MANAGER_REF="${MANAGER_REF:-}"
 
 case "${MANAGER}" in
-  none|kernelsu|kernelsu-next|sukisu-ultra|resukisu) ;;
+  none|kernelsu|kernelsu-next|sukisu-ultra|sukisu-nova|resukisu) ;;
   *) echo "::error::Unsupported manager: ${MANAGER}"; exit 1 ;;
 esac
 
@@ -87,6 +87,9 @@ if [[ "${ENABLE_SUSFS}" == "true" ]]; then
     sukisu-ultra)
       [[ -z "${MANAGER_REF}" || "${MANAGER_REF}" == "builtin" ]] || { echo "::error::SukiSU Ultra + SUSFS requires official ref builtin"; exit 1; }
       ;;
+    sukisu-nova)
+      [[ -z "${MANAGER_REF}" || "${MANAGER_REF}" == "builtin" ]] || { echo "::error::SukiSU Nova + SUSFS requires ref builtin"; exit 1; }
+      ;;
     resukisu)
       [[ -z "${MANAGER_REF}" || "${MANAGER_REF}" == "main" ]] || { echo "::error::ReSukiSU + SUSFS requires official ref main"; exit 1; }
       ;;
@@ -96,7 +99,7 @@ if [[ "${ENABLE_SUSFS}" == "true" ]]; then
     exit 1
   fi
   if [[ "${SUSFS_VERSION}" == "custom" && -z "${SUSFS_REF}" ]]; then
-    echo "::error::custom SUSFS_VERSION requires SUSFS_REF as branch/tag/commit"
+    echo "::error::custom SUSFS_VERSION requires SUFS_REF as branch/tag/commit"
     exit 1
   fi
   if [[ -n "${SUSFS_REF}" && ! "${SUSFS_REF}" =~ ^[A-Za-z0-9._/-]+$ ]]; then
