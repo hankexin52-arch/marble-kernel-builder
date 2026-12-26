@@ -81,6 +81,7 @@ if SOURCE_REPO=owner/repo SOURCE_REF=main MANAGER=kernelsu-next MANAGER_REF=dev 
   fail "validation accepted official KernelSU-Next dev with SUSFS"
 fi
 expect_validation_success sukisu-ultra true
+expect_validation_success sukisu-nova true
 expect_validation_success resukisu true
 
 if SOURCE_REPO=owner/repo SOURCE_REF=main MANAGER=kernelsu-next ENABLE_SUSFS=true \
