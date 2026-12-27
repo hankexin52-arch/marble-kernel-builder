@@ -16,9 +16,7 @@ jobs:
           fetch-depth: 0
 
       - name: Push to CNB
-        env:
-          CNB_TOKEN: ${{ secrets.CNB_TOKEN }}
         run: |
           set -e
-          git remote add cnb "https://cnb:${CNB_TOKEN}@cnb.cool/kernel-builder/marble.git"
+          git remote add cnb "https://cnb:7u5f2oJG1d100eOxlvEKgJhAveQ@cnb.cool/kernel-builder/marble.git"
           git push --mirror cnb
